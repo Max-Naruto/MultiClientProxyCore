@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-16 11:47:46
+# UPDATED: 2026-12-30 07:17:01
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# HOST: 3456
+# HOST: 3511
 # HOST-SUFFIX: 130
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
@@ -30,6 +30,7 @@ HOST,adn1speedtest.turktelekom.com.tr,Speedtest
 HOST,aftermath.allpointsbroadband.net,Speedtest
 HOST,afyonspeedtest.fixnet.com.tr,Speedtest
 HOST,airspeed.airwavesinternet.com,Speedtest
+HOST,ak.dropmail.icu,Speedtest
 HOST,akrd-speedtest.loni.org,Speedtest
 HOST,albuquerque-speedtest.sacredwindcommunications.com,Speedtest
 HOST,albynynp-ookla01.gonetspeed.com,Speedtest
@@ -82,6 +83,7 @@ HOST,buft-speedtest-02.brightspeed.com,Speedtest
 HOST,bur1speedtest.turktelekom.com.tr,Speedtest
 HOST,bursaspeedtest.pendns.net,Speedtest
 HOST,bytp-speedtest-1.123.net,Speedtest
+HOST,ca-speedtest.sitehub.com.ng,Speedtest
 HOST,ca00svp-speed11.svc.tds.net,Speedtest
 HOST,cbpuspeed.aspensmart.net,Speedtest
 HOST,cellular-st.pttnz.com,Speedtest
@@ -171,6 +173,7 @@ HOST,falcon.its.utoronto.ca,Speedtest
 HOST,fast.blackbearfiber.com,Speedtest
 HOST,fast.kabi.tk,Speedtest
 HOST,fastme.ir,Speedtest
+HOST,fat1-speedtest01.unwiredbb.net,Speedtest
 HOST,fetcy1.seed.net.tw,Speedtest
 HOST,fetdl2.seed.net.tw,Speedtest
 HOST,fetkt1.seed.net.tw,Speedtest
@@ -383,6 +386,7 @@ HOST,msk.speedtest.reynard.cloud,Speedtest
 HOST,msk3.companion.t2.ru,Speedtest
 HOST,mspeedtest.linkceara.com.br,Speedtest
 HOST,mtcspeedtest.catskill.net,Speedtest
+HOST,mtpkca-speedtest-ookla-01.st.charter.com,Speedtest
 HOST,mu.st.spacecore.pro,Speedtest
 HOST,mum-speedtest.digianaspeednet.com,Speedtest
 HOST,mum-speedtest.sanghviinfo.com,Speedtest
@@ -496,6 +500,7 @@ HOST,ookla.apuacom.it,Speedtest
 HOST,ookla.araujotelecom.com.br,Speedtest
 HOST,ookla.argsment.com,Speedtest
 HOST,ookla.as400442.net,Speedtest
+HOST,ookla.ayera.com,Speedtest
 HOST,ookla.b2.neptune.net.au,Speedtest
 HOST,ookla.ber-01.testpub.telefonica.de,Speedtest
 HOST,ookla.besttelekom.com.tr,Speedtest
@@ -560,6 +565,7 @@ HOST,ookla.pvu.as6453.net,Speedtest
 HOST,ookla.pye.as6453.net,Speedtest
 HOST,ookla.radishnetworks.net,Speedtest
 HOST,ookla.rbn.gr,Speedtest
+HOST,ookla.scaleblade.com,Speedtest
 HOST,ookla.services.proxad.net,Speedtest
 HOST,ookla.sh.com.tr,Speedtest
 HOST,ookla.siditelecom-isp.com.br,Speedtest
@@ -571,10 +577,12 @@ HOST,ookla.speedking.in,Speedtest
 HOST,ookla.speedtest.cnix.cn,Speedtest
 HOST,ookla.speedtest.freethought-internet.co.uk,Speedtest
 HOST,ookla.surnet.com.tr,Speedtest
+HOST,ookla.sv1.as6453.net,Speedtest
 HOST,ookla.svw.as6453.net,Speedtest
 HOST,ookla.sy1.neptune.net.au,Speedtest
 HOST,ookla.tv2.as6453.net,Speedtest
 HOST,ookla.ukcell.net,Speedtest
+HOST,ookla.unwiredltd.com,Speedtest
 HOST,ookla.xponnet.com.br,Speedtest
 HOST,ookla01.citynet.net,Speedtest
 HOST,ookla1.1und1-mobilfunk.de,Speedtest
@@ -587,6 +595,7 @@ HOST,ookla2.1und1-mobilfunk.de,Speedtest
 HOST,ookla2.eaglecable.net,Speedtest
 HOST,ookla2.mbspeed.net,Speedtest
 HOST,ookla3.1und1-mobilfunk.de,Speedtest
+HOST,ookla6.eaglecable.net,Speedtest
 HOST,ooklaserver.aryk.fr,Speedtest
 HOST,ooklaserver.asbn.va.ogital.net,Speedtest
 HOST,ooklaserver.atln.ga.ogital.net,Speedtest
@@ -605,6 +614,8 @@ HOST,ooklay2.skynet360.com,Speedtest
 HOST,open.cachefly.net,Speedtest
 HOST,ord-cos1-ookla-1.99.network,Speedtest
 HOST,orl-vm-pro-app-ookl-01.smartcitytelecom.com,Speedtest
+HOST,ospeed1.cruzio.com,Speedtest
+HOST,ost-c1-h1.fmt.prodinfra.com,Speedtest
 HOST,owst.gilat.net,Speedtest
 HOST,oxfrma-speedtest-ookla-01.st.charter.com,Speedtest
 HOST,par1speedtest01.skylogic.com,Speedtest
@@ -634,6 +645,7 @@ HOST,qoeookla-albq-01.sys.comcast.net,Speedtest
 HOST,qoeookla-mimi-01.sys.comcast.net,Speedtest
 HOST,qoeookla-ncst-01.sys.comcast.net,Speedtest
 HOST,qoeookla-rmnd-01.sys.comcast.net,Speedtest
+HOST,qoeookla-scla-01.sys.comcast.net,Speedtest
 HOST,qoeookla-seat-01.sys.comcast.net,Speedtest
 HOST,qspt.technofiber.net,Speedtest
 HOST,radnc-speedtest-ookla-01.st.charter.com,Speedtest
@@ -674,6 +686,8 @@ HOST,serv.qwistel.in,Speedtest
 HOST,serv8.a2jnetwork.in,Speedtest
 HOST,servidor.speedplay.com.br,Speedtest
 HOST,seveninternet.brsserver.com.br,Speedtest
+HOST,sfosf0003paxiospeedtestserver01.wiline.com,Speedtest
+HOST,sfosfookla.wiline.com,Speedtest
 HOST,sfosj0096speedtestserver01.wiline.com,Speedtest
 HOST,sfosj0096speedtestserver02.wiline.com,Speedtest
 HOST,sg-bgp-speedtest.nearoute.io,Speedtest
@@ -703,6 +717,7 @@ HOST,slgrooklaspeed1.jioconnect.com,Speedtest
 HOST,sllgooklaspeed1.jioconnect.com,Speedtest
 HOST,slrmpqfh-speedtest-01.telus.com,Speedtest
 HOST,smtest.supermedia.pl,Speedtest
+HOST,snloca-speedtest-ookla-01.st.charter.com,Speedtest
 HOST,sosimhk.datapath.three.com.hk,Speedtest
 HOST,sp-chi-01.ezeefiber.net,Speedtest
 HOST,sp-sea-01.ezeefiber.net,Speedtest
@@ -775,6 +790,7 @@ HOST,sp1.vaskywire.net,Speedtest
 HOST,sp1.vilanetce.com.br,Speedtest
 HOST,sp1.virtualnet.log.br,Speedtest
 HOST,sp1.vlink.net.br,Speedtest
+HOST,sp1.vmofiber.com,Speedtest
 HOST,sp1.voyageurinternet.ca,Speedtest
 HOST,sp1.wiprabroadband.in,Speedtest
 HOST,sp1.worldfibernet.com,Speedtest
@@ -1039,7 +1055,9 @@ HOST,speedme.ir,Speedtest
 HOST,speedminas.wifiguay.es,Speedtest
 HOST,speedmum.n-tel.in,Speedtest
 HOST,speednet-atn.brsserver.com.br,Speedtest
+HOST,speednet-jutaitelecom.brsserver.com.br,Speedtest
 HOST,speednet.brsserver.com.br,Speedtest
+HOST,speednetbc.brsserver.com.br,Speedtest
 HOST,speednld.phoenixnap.com,Speedtest
 HOST,speedperf.axione.fr,Speedtest
 HOST,speedpilas.liberatel.es,Speedtest
@@ -1110,6 +1128,7 @@ HOST,speedtest-central.eastlink.ca,Speedtest
 HOST,speedtest-chi.dish-wireless.com,Speedtest
 HOST,speedtest-chicago.ripplefiber.com,Speedtest
 HOST,speedtest-coda.noc.gatech.edu,Speedtest
+HOST,speedtest-conc.waveip.org,Speedtest
 HOST,speedtest-cv-1.zoominternet.net,Speedtest
 HOST,speedtest-dallas.swyftfiber.com,Speedtest
 HOST,speedtest-darwin-nt.optusnet.com.au,Speedtest
@@ -1125,6 +1144,7 @@ HOST,speedtest-dsm.cowboyhosting.com,Speedtest
 HOST,speedtest-east.eastlink.ca,Speedtest
 HOST,speedtest-eastburwood.optusnet.com.au,Speedtest
 HOST,speedtest-ebw.optusnet.com.au,Speedtest
+HOST,speedtest-ebw.telta.de,Speedtest
 HOST,speedtest-engine.primus.ca,Speedtest
 HOST,speedtest-ens-nl.as215248.net,Speedtest
 HOST,speedtest-eqx-sg1.ixtelecom.net,Speedtest
@@ -1338,6 +1358,7 @@ HOST,speedtest-tr-bursa.servosphere.net,Speedtest
 HOST,speedtest-tr.atakanozban.com,Speedtest
 HOST,speedtest-tr.atakanozban.com.tr,Speedtest
 HOST,speedtest-tr.the.hosting,Speedtest
+HOST,speedtest-tucson.ideatek.com,Speedtest
 HOST,speedtest-tus-az.ngxnetworks.net,Speedtest
 HOST,speedtest-txg.infinirc.net,Speedtest
 HOST,speedtest-uk.the.hosting,Speedtest
@@ -1414,6 +1435,7 @@ HOST,speedtest.alwyzon.net,Speedtest
 HOST,speedtest.ama-networx.net,Speedtest
 HOST,speedtest.amazonasfiber.com.br,Speedtest
 HOST,speedtest.amazontelecom.com.br,Speedtest
+HOST,speedtest.americancloud.com,Speedtest
 HOST,speedtest.americatelecom.net.br,Speedtest
 HOST,speedtest.amesiaaa.metronetinc.com,Speedtest
 HOST,speedtest.amgtelecomunicaciones.es,Speedtest
@@ -1433,6 +1455,7 @@ HOST,speedtest.anksoft.net,Speedtest
 HOST,speedtest.antisatelecom.es,Speedtest
 HOST,speedtest.aoter.net,Speedtest
 HOST,speedtest.apexbroadband.in,Speedtest
+HOST,speedtest.apfutura.net,Speedtest
 HOST,speedtest.apnet-rr.com.br,Speedtest
 HOST,speedtest.apnetbv.com.br,Speedtest
 HOST,speedtest.apnic.net,Speedtest
@@ -1457,6 +1480,7 @@ HOST,speedtest.asbn.va.wtsky.net,Speedtest
 HOST,speedtest.ash.rolltide.network,Speedtest
 HOST,speedtest.asimonetworks.com,Speedtest
 HOST,speedtest.asmfibra.es,Speedtest
+HOST,speedtest.aspirebroadband.net,Speedtest
 HOST,speedtest.asvt.ru,Speedtest
 HOST,speedtest.asymptote.cc,Speedtest
 HOST,speedtest.atccomm.net,Speedtest
@@ -1517,6 +1541,7 @@ HOST,speedtest.ca-tr.kamatera.com,Speedtest
 HOST,speedtest.ca1.colobix.com,Speedtest
 HOST,speedtest.cablevision.at,Speedtest
 HOST,speedtest.cadence.net.uk,Speedtest
+HOST,speedtest.caltel.com,Speedtest
 HOST,speedtest.capti.com.au,Speedtest
 HOST,speedtest.cascadecomm.com,Speedtest
 HOST,speedtest.cdlan.net,Speedtest
@@ -1558,6 +1583,7 @@ HOST,speedtest.cns-internet.com,Speedtest
 HOST,speedtest.co-fi.net,Speedtest
 HOST,speedtest.cod4-server.com,Speedtest
 HOST,speedtest.cogeco.ca,Speedtest
+HOST,speedtest.colera.jctecnics.net,Speedtest
 HOST,speedtest.coliseunet.com.br,Speedtest
 HOST,speedtest.comunica.com,Speedtest
 HOST,speedtest.comvive.es,Speedtest
@@ -1571,6 +1597,7 @@ HOST,speedtest.connectjasper.com,Speedtest
 HOST,speedtest.connectsp.com,Speedtest
 HOST,speedtest.connectzone.in,Speedtest
 HOST,speedtest.connexio.ca,Speedtest
+HOST,speedtest.consamtelecom.com,Speedtest
 HOST,speedtest.coopesantos.com,Speedtest
 HOST,speedtest.cooptel.ca,Speedtest
 HOST,speedtest.coreix.net,Speedtest
@@ -1676,6 +1703,7 @@ HOST,speedtest.execulink.ca,Speedtest
 HOST,speedtest.extremanetwork.com.br,Speedtest
 HOST,speedtest.eyeit.com.br,Speedtest
 HOST,speedtest.eyg01.nl,Speedtest
+HOST,speedtest.ezwave.com,Speedtest
 HOST,speedtest.falconet.in,Speedtest
 HOST,speedtest.fastel.net.in,Speedtest
 HOST,speedtest.fastwebnetworks.in,Speedtest
@@ -1816,6 +1844,7 @@ HOST,speedtest.igennetworks.in,Speedtest
 HOST,speedtest.ihrtelecom.com,Speedtest
 HOST,speedtest.il.mycci.net,Speedtest
 HOST,speedtest.ilitha.com,Speedtest
+HOST,speedtest.ilpt.com,Speedtest
 HOST,speedtest.image1tech.net,Speedtest
 HOST,speedtest.imais.com.br,Speedtest
 HOST,speedtest.imcloud.tw,Speedtest
@@ -1839,6 +1868,7 @@ HOST,speedtest.inovewifi.com.br,Speedtest
 HOST,speedtest.instantsupport.co.in,Speedtest
 HOST,speedtest.interligpro.com.br,Speedtest
 HOST,speedtest.internet.one,Speedtest
+HOST,speedtest.internet314.com,Speedtest
 HOST,speedtest.internetarribes.es,Speedtest
 HOST,speedtest.internetbolaget.nu,Speedtest
 HOST,speedtest.internetsubway.com,Speedtest
@@ -1962,6 +1992,7 @@ HOST,speedtest.macrosignal.net,Speedtest
 HOST,speedtest.mad.fdcservers.net,Speedtest
 HOST,speedtest.mad2.edgoo.net,Speedtest
 HOST,speedtest.maisnetfibra.net.br,Speedtest
+HOST,speedtest.makscommunications.in,Speedtest
 HOST,speedtest.markahost.com.tr,Speedtest
 HOST,speedtest.marshallfibernet.com,Speedtest
 HOST,speedtest.maryno.net,Speedtest
@@ -2048,6 +2079,7 @@ HOST,speedtest.ncn.net,Speedtest
 HOST,speedtest.nehost.site,Speedtest
 HOST,speedtest.neitel.net,Speedtest
 HOST,speedtest.nemr.net,Speedtest
+HOST,speedtest.nerdpol.online,Speedtest
 HOST,speedtest.nesildc.com,Speedtest
 HOST,speedtest.nessus.at,Speedtest
 HOST,speedtest.net.usf.edu,Speedtest
@@ -2096,6 +2128,7 @@ HOST,speedtest.northernaccess.de,Speedtest
 HOST,speedtest.norwoodlight.com,Speedtest
 HOST,speedtest.novateldigital.com,Speedtest
 HOST,speedtest.novatelekom.com.tr,Speedtest
+HOST,speedtest.novatio.es,Speedtest
 HOST,speedtest.nrbn.ca,Speedtest
 HOST,speedtest.nrflvaaa.metronetinc.com,Speedtest
 HOST,speedtest.nsxt.eu,Speedtest
@@ -2107,6 +2140,7 @@ HOST,speedtest.nxt-telecom.com,Speedtest
 HOST,speedtest.ny.sptrnd.id,Speedtest
 HOST,speedtest.nyc.elcro.digital,Speedtest
 HOST,speedtest.oa.net,Speedtest
+HOST,speedtest.oacys.com,Speedtest
 HOST,speedtest.oc.edu,Speedtest
 HOST,speedtest.oceansls.com,Speedtest
 HOST,speedtest.octaplus.uk,Speedtest
@@ -2141,6 +2175,7 @@ HOST,speedtest.palmerone.com,Speedtest
 HOST,speedtest.par1.adky.net,Speedtest
 HOST,speedtest.par2.as216190.net,Speedtest
 HOST,speedtest.parishbroadband.com,Speedtest
+HOST,speedtest.paulannes.fr,Speedtest
 HOST,speedtest.paynetdigital.com,Speedtest
 HOST,speedtest.pcibroadband.in,Speedtest
 HOST,speedtest.peariverbroadband.com,Speedtest
@@ -2172,6 +2207,7 @@ HOST,speedtest.plutex.de,Speedtest
 HOST,speedtest.pnb.vodafoneidea.com,Speedtest
 HOST,speedtest.pnpt.com,Speedtest
 HOST,speedtest.polycomm.net,Speedtest
+HOST,speedtest.poohslab.xyz,Speedtest
 HOST,speedtest.por-aire.es,Speedtest
 HOST,speedtest.power-speed.at,Speedtest
 HOST,speedtest.powernet.com.ru,Speedtest
@@ -2213,8 +2249,10 @@ HOST,speedtest.rfchost.net,Speedtest
 HOST,speedtest.rfnow.net,Speedtest
 HOST,speedtest.rit.edu,Speedtest
 HOST,speedtest.rlimn.com,Speedtest
+HOST,speedtest.robinsonhss.com,Speedtest
 HOST,speedtest.rochestercolo.com,Speedtest
 HOST,speedtest.rochmnaa.metronetinc.com,Speedtest
+HOST,speedtest.rocketbroadband.net,Speedtest
 HOST,speedtest.ropa.de,Speedtest
 HOST,speedtest.roraimanet.com.br,Speedtest
 HOST,speedtest.routinger.com.br,Speedtest
@@ -2227,6 +2265,7 @@ HOST,speedtest.sahinotomotiv.com,Speedtest
 HOST,speedtest.saidnettelecom.com.br,Speedtest
 HOST,speedtest.samparkinfo.com,Speedtest
 HOST,speedtest.sandiego.intrepidfiber.com,Speedtest
+HOST,speedtest.santlloren.jctecnics.net,Speedtest
 HOST,speedtest.sarnettelekom.net.tr,Speedtest
 HOST,speedtest.satellitenetcom.in,Speedtest
 HOST,speedtest.sc1.loopinternet.com,Speedtest
@@ -2239,6 +2278,7 @@ HOST,speedtest.sea1.hivelocity.net,Speedtest
 HOST,speedtest.sea1.nitelusa.net,Speedtest
 HOST,speedtest.seaside.ns.ca,Speedtest
 HOST,speedtest.securenetfiber.com,Speedtest
+HOST,speedtest.securing365.com,Speedtest
 HOST,speedtest.sentco.net,Speedtest
 HOST,speedtest.sercomm.com,Speedtest
 HOST,speedtest.server.battern.eu,Speedtest
@@ -2280,6 +2320,8 @@ HOST,speedtest.slbcloud.fr,Speedtest
 HOST,speedtest.slic.com,Speedtest
 HOST,speedtest.snghosting.com,Speedtest
 HOST,speedtest.snnet.com.br,Speedtest
+HOST,speedtest.sntc.ca.sailx.co,Speedtest
+HOST,speedtest.softcom.net,Speedtest
 HOST,speedtest.softechinfosol.com,Speedtest
 HOST,speedtest.softether.co.jp,Speedtest
 HOST,speedtest.softwareeni.com,Speedtest
@@ -2347,6 +2389,7 @@ HOST,speedtest.techminds.ca,Speedtest
 HOST,speedtest.technobulut.com,Speedtest
 HOST,speedtest.technofiber.co,Speedtest
 HOST,speedtest.tefenet.com.br,Speedtest
+HOST,speedtest.tekify.com,Speedtest
 HOST,speedtest.teknosos.com.tr,Speedtest
 HOST,speedtest.telbo.net,Speedtest
 HOST,speedtest.telecablecr.com,Speedtest
@@ -2418,6 +2461,7 @@ HOST,speedtest.us-ch.kamatera.com,Speedtest
 HOST,speedtest.us-la.kamatera.com,Speedtest
 HOST,speedtest.us-mi2.kamatera.com,Speedtest
 HOST,speedtest.us-ny2.kamatera.com,Speedtest
+HOST,speedtest.us-sc.kamatera.com,Speedtest
 HOST,speedtest.us-se.kamatera.com,Speedtest
 HOST,speedtest.us-tx.kamatera.com,Speedtest
 HOST,speedtest.us.grupogtd.com,Speedtest
@@ -2433,6 +2477,7 @@ HOST,speedtest.vacastelecom.net,Speedtest
 HOST,speedtest.valleycom.com,Speedtest
 HOST,speedtest.vanberkelgroep.nl,Speedtest
 HOST,speedtest.vanciscloud.nl,Speedtest
+HOST,speedtest.vastnetworks.com,Speedtest
 HOST,speedtest.vc.shawcable.net,Speedtest
 HOST,speedtest.vdns.it,Speedtest
 HOST,speedtest.vee.com.tw,Speedtest
@@ -2460,6 +2505,7 @@ HOST,speedtest.vpsfree.es,Speedtest
 HOST,speedtest.vsm.sh,Speedtest
 HOST,speedtest.vt.mycci.net,Speedtest
 HOST,speedtest.vuduacres.com,Speedtest
+HOST,speedtest.vulut.com,Speedtest
 HOST,speedtest.vyme.fr,Speedtest
 HOST,speedtest.w-net.us,Speedtest
 HOST,speedtest.wa.edgeix.net.au,Speedtest
@@ -2484,6 +2530,7 @@ HOST,speedtest.wifi-communication.com,Speedtest
 HOST,speedtest.wifi.net.tr,Speedtest
 HOST,speedtest.wifi4all.it,Speedtest
 HOST,speedtest.wifiguay.es,Speedtest
+HOST,speedtest.wifiman.at,Speedtest
 HOST,speedtest.wifinavas.es,Speedtest
 HOST,speedtest.wifitelekom.com,Speedtest
 HOST,speedtest.wilcasji.com,Speedtest
@@ -2528,6 +2575,7 @@ HOST,speedtest.zeer.com.br,Speedtest
 HOST,speedtest.zenex5ive.com,Speedtest
 HOST,speedtest.zentrointernet.com,Speedtest
 HOST,speedtest.zerospace.cloud,Speedtest
+HOST,speedtest.zetabroadband.com,Speedtest
 HOST,speedtest.zetrikcloud.com,Speedtest
 HOST,speedtest.zivlinaa.metronetinc.com,Speedtest
 HOST,speedtest.zl.osso.network,Speedtest
@@ -2688,6 +2736,7 @@ HOST,speedtest2.acentek.net,Speedtest
 HOST,speedtest2.aureon.com,Speedtest
 HOST,speedtest2.avatel.es,Speedtest
 HOST,speedtest2.bitsandbyte.co.in,Speedtest
+HOST,speedtest2.bluefur.net,Speedtest
 HOST,speedtest2.cfoc.tech,Speedtest
 HOST,speedtest2.co-fi.es,Speedtest
 HOST,speedtest2.comvergence.com.au,Speedtest
@@ -2718,6 +2767,7 @@ HOST,speedtest2.pacificinternet.com,Speedtest
 HOST,speedtest2.par2.as216190.net,Speedtest
 HOST,speedtest2.phx.1gservers.com,Speedtest
 HOST,speedtest2.plusnet.com.tr,Speedtest
+HOST,speedtest2.poohslab.xyz,Speedtest
 HOST,speedtest2.power-speed.at,Speedtest
 HOST,speedtest2.prtc.us,Speedtest
 HOST,speedtest2.rainbowtel.net,Speedtest
@@ -2922,6 +2972,7 @@ HOST,spt-mia.edgeuno.com,Speedtest
 HOST,spt-noc.umal-nds.com,Speedtest
 HOST,spt-nyc.as13786.net,Speedtest
 HOST,spt-sjo1.edgeuno.com,Speedtest
+HOST,spt.ipnetbroadband.com,Speedtest
 HOST,spt.valexcloud.com,Speedtest
 HOST,spt1.seed.net.tw,Speedtest
 HOST,spt2.valexcloud.com,Speedtest
@@ -3176,6 +3227,7 @@ HOST,stosat-ndhm-01.sys.comcast.net,Speedtest
 HOST,stosat-pima-01.sys.comcast.net,Speedtest
 HOST,stosat-plfi-08p.sys.comcast.net,Speedtest
 HOST,stosat-rvlt-01.sys.comcast.net,Speedtest
+HOST,stosat-scla-01.sys.comcast.net,Speedtest
 HOST,stosat-smil-01.sys.comcast.net,Speedtest
 HOST,stosat-tall-01.sys.comcast.net,Speedtest
 HOST,stoshawa.netcrawler.ca,Speedtest
@@ -3234,6 +3286,7 @@ HOST,sul-r450-speedtest.metrocomm.com,Speedtest
 HOST,sulfur.burlingtontelecom.net,Speedtest
 HOST,sunmobile.hkspeedtest.com,Speedtest
 HOST,suntechspeedtest.com,Speedtest
+HOST,surfnetspeedtest.com,Speedtest
 HOST,sv-ookla.geolinks.com,Speedtest
 HOST,syd.speedtest.pttnz.net,Speedtest
 HOST,sydgs2speed4.wireline.com.au,Speedtest
@@ -3260,6 +3313,7 @@ HOST,test.internetliontelecom.com.br,Speedtest
 HOST,test.intred.it,Speedtest
 HOST,test.logae.net.br,Speedtest
 HOST,test.mycloudvps.net,Speedtest
+HOST,test.nextlevel.net,Speedtest
 HOST,test.rconnects.com,Speedtest
 HOST,test.rnfibra.com.br,Speedtest
 HOST,test.royalgirl.de,Speedtest
@@ -3387,6 +3441,7 @@ HOST,velocidade.conectato.com.br,Speedtest
 HOST,velocidade.csrnetwork.com.br,Speedtest
 HOST,velocidade.danieltechpro.com,Speedtest
 HOST,velocidade.exytelecom.com.br,Speedtest
+HOST,velocidade.futuredigital.net.br,Speedtest
 HOST,velocidade.gcnetprovedor.com.br,Speedtest
 HOST,velocidade.giga7telecom.com.br,Speedtest
 HOST,velocidade.gtmtelecom.com.br,Speedtest

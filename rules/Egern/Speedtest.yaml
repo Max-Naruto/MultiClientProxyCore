@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-16 11:47:51
+# UPDATED: 2026-12-30 07:17:05
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
 domain_set:
@@ -26,6 +26,7 @@ domain_set:
   - aftermath.allpointsbroadband.net
   - afyonspeedtest.fixnet.com.tr
   - airspeed.airwavesinternet.com
+  - ak.dropmail.icu
   - akrd-speedtest.loni.org
   - albuquerque-speedtest.sacredwindcommunications.com
   - albynynp-ookla01.gonetspeed.com
@@ -78,6 +79,7 @@ domain_set:
   - bur1speedtest.turktelekom.com.tr
   - bursaspeedtest.pendns.net
   - bytp-speedtest-1.123.net
+  - ca-speedtest.sitehub.com.ng
   - ca00svp-speed11.svc.tds.net
   - cbpuspeed.aspensmart.net
   - cellular-st.pttnz.com
@@ -167,6 +169,7 @@ domain_set:
   - fast.blackbearfiber.com
   - fast.kabi.tk
   - fastme.ir
+  - fat1-speedtest01.unwiredbb.net
   - fetcy1.seed.net.tw
   - fetdl2.seed.net.tw
   - fetkt1.seed.net.tw
@@ -379,6 +382,7 @@ domain_set:
   - msk3.companion.t2.ru
   - mspeedtest.linkceara.com.br
   - mtcspeedtest.catskill.net
+  - mtpkca-speedtest-ookla-01.st.charter.com
   - mu.st.spacecore.pro
   - mum-speedtest.digianaspeednet.com
   - mum-speedtest.sanghviinfo.com
@@ -492,6 +496,7 @@ domain_set:
   - ookla.araujotelecom.com.br
   - ookla.argsment.com
   - ookla.as400442.net
+  - ookla.ayera.com
   - ookla.b2.neptune.net.au
   - ookla.ber-01.testpub.telefonica.de
   - ookla.besttelekom.com.tr
@@ -556,6 +561,7 @@ domain_set:
   - ookla.pye.as6453.net
   - ookla.radishnetworks.net
   - ookla.rbn.gr
+  - ookla.scaleblade.com
   - ookla.services.proxad.net
   - ookla.sh.com.tr
   - ookla.siditelecom-isp.com.br
@@ -567,10 +573,12 @@ domain_set:
   - ookla.speedtest.cnix.cn
   - ookla.speedtest.freethought-internet.co.uk
   - ookla.surnet.com.tr
+  - ookla.sv1.as6453.net
   - ookla.svw.as6453.net
   - ookla.sy1.neptune.net.au
   - ookla.tv2.as6453.net
   - ookla.ukcell.net
+  - ookla.unwiredltd.com
   - ookla.xponnet.com.br
   - ookla01.citynet.net
   - ookla1.1und1-mobilfunk.de
@@ -583,6 +591,7 @@ domain_set:
   - ookla2.eaglecable.net
   - ookla2.mbspeed.net
   - ookla3.1und1-mobilfunk.de
+  - ookla6.eaglecable.net
   - ooklaserver.aryk.fr
   - ooklaserver.asbn.va.ogital.net
   - ooklaserver.atln.ga.ogital.net
@@ -601,6 +610,8 @@ domain_set:
   - open.cachefly.net
   - ord-cos1-ookla-1.99.network
   - orl-vm-pro-app-ookl-01.smartcitytelecom.com
+  - ospeed1.cruzio.com
+  - ost-c1-h1.fmt.prodinfra.com
   - owst.gilat.net
   - oxfrma-speedtest-ookla-01.st.charter.com
   - par1speedtest01.skylogic.com
@@ -630,6 +641,7 @@ domain_set:
   - qoeookla-mimi-01.sys.comcast.net
   - qoeookla-ncst-01.sys.comcast.net
   - qoeookla-rmnd-01.sys.comcast.net
+  - qoeookla-scla-01.sys.comcast.net
   - qoeookla-seat-01.sys.comcast.net
   - qspt.technofiber.net
   - radnc-speedtest-ookla-01.st.charter.com
@@ -670,6 +682,8 @@ domain_set:
   - serv8.a2jnetwork.in
   - servidor.speedplay.com.br
   - seveninternet.brsserver.com.br
+  - sfosf0003paxiospeedtestserver01.wiline.com
+  - sfosfookla.wiline.com
   - sfosj0096speedtestserver01.wiline.com
   - sfosj0096speedtestserver02.wiline.com
   - sg-bgp-speedtest.nearoute.io
@@ -699,6 +713,7 @@ domain_set:
   - sllgooklaspeed1.jioconnect.com
   - slrmpqfh-speedtest-01.telus.com
   - smtest.supermedia.pl
+  - snloca-speedtest-ookla-01.st.charter.com
   - sosimhk.datapath.three.com.hk
   - sp-chi-01.ezeefiber.net
   - sp-sea-01.ezeefiber.net
@@ -771,6 +786,7 @@ domain_set:
   - sp1.vilanetce.com.br
   - sp1.virtualnet.log.br
   - sp1.vlink.net.br
+  - sp1.vmofiber.com
   - sp1.voyageurinternet.ca
   - sp1.wiprabroadband.in
   - sp1.worldfibernet.com
@@ -1035,7 +1051,9 @@ domain_set:
   - speedminas.wifiguay.es
   - speedmum.n-tel.in
   - speednet-atn.brsserver.com.br
+  - speednet-jutaitelecom.brsserver.com.br
   - speednet.brsserver.com.br
+  - speednetbc.brsserver.com.br
   - speednld.phoenixnap.com
   - speedperf.axione.fr
   - speedpilas.liberatel.es
@@ -1106,6 +1124,7 @@ domain_set:
   - speedtest-chi.dish-wireless.com
   - speedtest-chicago.ripplefiber.com
   - speedtest-coda.noc.gatech.edu
+  - speedtest-conc.waveip.org
   - speedtest-cv-1.zoominternet.net
   - speedtest-dallas.swyftfiber.com
   - speedtest-darwin-nt.optusnet.com.au
@@ -1121,6 +1140,7 @@ domain_set:
   - speedtest-east.eastlink.ca
   - speedtest-eastburwood.optusnet.com.au
   - speedtest-ebw.optusnet.com.au
+  - speedtest-ebw.telta.de
   - speedtest-engine.primus.ca
   - speedtest-ens-nl.as215248.net
   - speedtest-eqx-sg1.ixtelecom.net
@@ -1334,6 +1354,7 @@ domain_set:
   - speedtest-tr.atakanozban.com
   - speedtest-tr.atakanozban.com.tr
   - speedtest-tr.the.hosting
+  - speedtest-tucson.ideatek.com
   - speedtest-tus-az.ngxnetworks.net
   - speedtest-txg.infinirc.net
   - speedtest-uk.the.hosting
@@ -1410,6 +1431,7 @@ domain_set:
   - speedtest.ama-networx.net
   - speedtest.amazonasfiber.com.br
   - speedtest.amazontelecom.com.br
+  - speedtest.americancloud.com
   - speedtest.americatelecom.net.br
   - speedtest.amesiaaa.metronetinc.com
   - speedtest.amgtelecomunicaciones.es
@@ -1429,6 +1451,7 @@ domain_set:
   - speedtest.antisatelecom.es
   - speedtest.aoter.net
   - speedtest.apexbroadband.in
+  - speedtest.apfutura.net
   - speedtest.apnet-rr.com.br
   - speedtest.apnetbv.com.br
   - speedtest.apnic.net
@@ -1453,6 +1476,7 @@ domain_set:
   - speedtest.ash.rolltide.network
   - speedtest.asimonetworks.com
   - speedtest.asmfibra.es
+  - speedtest.aspirebroadband.net
   - speedtest.asvt.ru
   - speedtest.asymptote.cc
   - speedtest.atccomm.net
@@ -1513,6 +1537,7 @@ domain_set:
   - speedtest.ca1.colobix.com
   - speedtest.cablevision.at
   - speedtest.cadence.net.uk
+  - speedtest.caltel.com
   - speedtest.capti.com.au
   - speedtest.cascadecomm.com
   - speedtest.cdlan.net
@@ -1554,6 +1579,7 @@ domain_set:
   - speedtest.co-fi.net
   - speedtest.cod4-server.com
   - speedtest.cogeco.ca
+  - speedtest.colera.jctecnics.net
   - speedtest.coliseunet.com.br
   - speedtest.comunica.com
   - speedtest.comvive.es
@@ -1567,6 +1593,7 @@ domain_set:
   - speedtest.connectsp.com
   - speedtest.connectzone.in
   - speedtest.connexio.ca
+  - speedtest.consamtelecom.com
   - speedtest.coopesantos.com
   - speedtest.cooptel.ca
   - speedtest.coreix.net
@@ -1672,6 +1699,7 @@ domain_set:
   - speedtest.extremanetwork.com.br
   - speedtest.eyeit.com.br
   - speedtest.eyg01.nl
+  - speedtest.ezwave.com
   - speedtest.falconet.in
   - speedtest.fastel.net.in
   - speedtest.fastwebnetworks.in
@@ -1812,6 +1840,7 @@ domain_set:
   - speedtest.ihrtelecom.com
   - speedtest.il.mycci.net
   - speedtest.ilitha.com
+  - speedtest.ilpt.com
   - speedtest.image1tech.net
   - speedtest.imais.com.br
   - speedtest.imcloud.tw
@@ -1835,6 +1864,7 @@ domain_set:
   - speedtest.instantsupport.co.in
   - speedtest.interligpro.com.br
   - speedtest.internet.one
+  - speedtest.internet314.com
   - speedtest.internetarribes.es
   - speedtest.internetbolaget.nu
   - speedtest.internetsubway.com
@@ -1958,6 +1988,7 @@ domain_set:
   - speedtest.mad.fdcservers.net
   - speedtest.mad2.edgoo.net
   - speedtest.maisnetfibra.net.br
+  - speedtest.makscommunications.in
   - speedtest.markahost.com.tr
   - speedtest.marshallfibernet.com
   - speedtest.maryno.net
@@ -2044,6 +2075,7 @@ domain_set:
   - speedtest.nehost.site
   - speedtest.neitel.net
   - speedtest.nemr.net
+  - speedtest.nerdpol.online
   - speedtest.nesildc.com
   - speedtest.nessus.at
   - speedtest.net.usf.edu
@@ -2092,6 +2124,7 @@ domain_set:
   - speedtest.norwoodlight.com
   - speedtest.novateldigital.com
   - speedtest.novatelekom.com.tr
+  - speedtest.novatio.es
   - speedtest.nrbn.ca
   - speedtest.nrflvaaa.metronetinc.com
   - speedtest.nsxt.eu
@@ -2103,6 +2136,7 @@ domain_set:
   - speedtest.ny.sptrnd.id
   - speedtest.nyc.elcro.digital
   - speedtest.oa.net
+  - speedtest.oacys.com
   - speedtest.oc.edu
   - speedtest.oceansls.com
   - speedtest.octaplus.uk
@@ -2137,6 +2171,7 @@ domain_set:
   - speedtest.par1.adky.net
   - speedtest.par2.as216190.net
   - speedtest.parishbroadband.com
+  - speedtest.paulannes.fr
   - speedtest.paynetdigital.com
   - speedtest.pcibroadband.in
   - speedtest.peariverbroadband.com
@@ -2168,6 +2203,7 @@ domain_set:
   - speedtest.pnb.vodafoneidea.com
   - speedtest.pnpt.com
   - speedtest.polycomm.net
+  - speedtest.poohslab.xyz
   - speedtest.por-aire.es
   - speedtest.power-speed.at
   - speedtest.powernet.com.ru
@@ -2209,8 +2245,10 @@ domain_set:
   - speedtest.rfnow.net
   - speedtest.rit.edu
   - speedtest.rlimn.com
+  - speedtest.robinsonhss.com
   - speedtest.rochestercolo.com
   - speedtest.rochmnaa.metronetinc.com
+  - speedtest.rocketbroadband.net
   - speedtest.ropa.de
   - speedtest.roraimanet.com.br
   - speedtest.routinger.com.br
@@ -2223,6 +2261,7 @@ domain_set:
   - speedtest.saidnettelecom.com.br
   - speedtest.samparkinfo.com
   - speedtest.sandiego.intrepidfiber.com
+  - speedtest.santlloren.jctecnics.net
   - speedtest.sarnettelekom.net.tr
   - speedtest.satellitenetcom.in
   - speedtest.sc1.loopinternet.com
@@ -2235,6 +2274,7 @@ domain_set:
   - speedtest.sea1.nitelusa.net
   - speedtest.seaside.ns.ca
   - speedtest.securenetfiber.com
+  - speedtest.securing365.com
   - speedtest.sentco.net
   - speedtest.sercomm.com
   - speedtest.server.battern.eu
@@ -2276,6 +2316,8 @@ domain_set:
   - speedtest.slic.com
   - speedtest.snghosting.com
   - speedtest.snnet.com.br
+  - speedtest.sntc.ca.sailx.co
+  - speedtest.softcom.net
   - speedtest.softechinfosol.com
   - speedtest.softether.co.jp
   - speedtest.softwareeni.com
@@ -2343,6 +2385,7 @@ domain_set:
   - speedtest.technobulut.com
   - speedtest.technofiber.co
   - speedtest.tefenet.com.br
+  - speedtest.tekify.com
   - speedtest.teknosos.com.tr
   - speedtest.telbo.net
   - speedtest.telecablecr.com
@@ -2414,6 +2457,7 @@ domain_set:
   - speedtest.us-la.kamatera.com
   - speedtest.us-mi2.kamatera.com
   - speedtest.us-ny2.kamatera.com
+  - speedtest.us-sc.kamatera.com
   - speedtest.us-se.kamatera.com
   - speedtest.us-tx.kamatera.com
   - speedtest.us.grupogtd.com
@@ -2429,6 +2473,7 @@ domain_set:
   - speedtest.valleycom.com
   - speedtest.vanberkelgroep.nl
   - speedtest.vanciscloud.nl
+  - speedtest.vastnetworks.com
   - speedtest.vc.shawcable.net
   - speedtest.vdns.it
   - speedtest.vee.com.tw
@@ -2456,6 +2501,7 @@ domain_set:
   - speedtest.vsm.sh
   - speedtest.vt.mycci.net
   - speedtest.vuduacres.com
+  - speedtest.vulut.com
   - speedtest.vyme.fr
   - speedtest.w-net.us
   - speedtest.wa.edgeix.net.au
@@ -2480,6 +2526,7 @@ domain_set:
   - speedtest.wifi.net.tr
   - speedtest.wifi4all.it
   - speedtest.wifiguay.es
+  - speedtest.wifiman.at
   - speedtest.wifinavas.es
   - speedtest.wifitelekom.com
   - speedtest.wilcasji.com
@@ -2524,6 +2571,7 @@ domain_set:
   - speedtest.zenex5ive.com
   - speedtest.zentrointernet.com
   - speedtest.zerospace.cloud
+  - speedtest.zetabroadband.com
   - speedtest.zetrikcloud.com
   - speedtest.zivlinaa.metronetinc.com
   - speedtest.zl.osso.network
@@ -2684,6 +2732,7 @@ domain_set:
   - speedtest2.aureon.com
   - speedtest2.avatel.es
   - speedtest2.bitsandbyte.co.in
+  - speedtest2.bluefur.net
   - speedtest2.cfoc.tech
   - speedtest2.co-fi.es
   - speedtest2.comvergence.com.au
@@ -2714,6 +2763,7 @@ domain_set:
   - speedtest2.par2.as216190.net
   - speedtest2.phx.1gservers.com
   - speedtest2.plusnet.com.tr
+  - speedtest2.poohslab.xyz
   - speedtest2.power-speed.at
   - speedtest2.prtc.us
   - speedtest2.rainbowtel.net
@@ -2918,6 +2968,7 @@ domain_set:
   - spt-noc.umal-nds.com
   - spt-nyc.as13786.net
   - spt-sjo1.edgeuno.com
+  - spt.ipnetbroadband.com
   - spt.valexcloud.com
   - spt1.seed.net.tw
   - spt2.valexcloud.com
@@ -3172,6 +3223,7 @@ domain_set:
   - stosat-pima-01.sys.comcast.net
   - stosat-plfi-08p.sys.comcast.net
   - stosat-rvlt-01.sys.comcast.net
+  - stosat-scla-01.sys.comcast.net
   - stosat-smil-01.sys.comcast.net
   - stosat-tall-01.sys.comcast.net
   - stoshawa.netcrawler.ca
@@ -3230,6 +3282,7 @@ domain_set:
   - sulfur.burlingtontelecom.net
   - sunmobile.hkspeedtest.com
   - suntechspeedtest.com
+  - surfnetspeedtest.com
   - sv-ookla.geolinks.com
   - syd.speedtest.pttnz.net
   - sydgs2speed4.wireline.com.au
@@ -3256,6 +3309,7 @@ domain_set:
   - test.intred.it
   - test.logae.net.br
   - test.mycloudvps.net
+  - test.nextlevel.net
   - test.rconnects.com
   - test.rnfibra.com.br
   - test.royalgirl.de
@@ -3383,6 +3437,7 @@ domain_set:
   - velocidade.csrnetwork.com.br
   - velocidade.danieltechpro.com
   - velocidade.exytelecom.com.br
+  - velocidade.futuredigital.net.br
   - velocidade.gcnetprovedor.com.br
   - velocidade.giga7telecom.com.br
   - velocidade.gtmtelecom.com.br

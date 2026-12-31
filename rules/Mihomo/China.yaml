@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-30 07:17:00
+# UPDATED: 2026-12-31 06:15:45
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # BEHAVIOR: classical
 # DOMAIN: 20
-# DOMAIN-SUFFIX: 6615
+# DOMAIN-SUFFIX: 6617
 # DOMAIN-KEYWORD: 10
 # DOMAIN-WILDCARD: 2
 # DOMAIN-REGEX: 3
@@ -2144,6 +2144,7 @@ payload:
 - 'DOMAIN-SUFFIX,eefcdn.com'
 - 'DOMAIN-SUFFIX,eefocus.com'
 - 'DOMAIN-SUFFIX,eeyy.com'
+- 'DOMAIN-SUFFIX,effirst.com'
 - 'DOMAIN-SUFFIX,eflycloud.com'
 - 'DOMAIN-SUFFIX,egsea.com'
 - 'DOMAIN-SUFFIX,ehaier.com'
@@ -4244,6 +4245,7 @@ payload:
 - 'DOMAIN-SUFFIX,nfpeople.com'
 - 'DOMAIN-SUFFIX,ngabbs.com'
 - 'DOMAIN-SUFFIX,ngacn.cc'
+- 'DOMAIN-SUFFIX,ngarihealth.com'
 - 'DOMAIN-SUFFIX,nia-teams.com'
 - 'DOMAIN-SUFFIX,nic.xin'
 - 'DOMAIN-SUFFIX,nicaifu.com'

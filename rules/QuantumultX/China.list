@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-30 07:17:01
+# UPDATED: 2026-12-31 06:15:47
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # HOST: 20
-# HOST-SUFFIX: 6615
+# HOST-SUFFIX: 6617
 # HOST-WILDCARD: 2
 # HOST-KEYWORD: 10
 # USER-AGENT: 31
@@ -2142,6 +2142,7 @@ HOST-SUFFIX,eebbk.net,China
 HOST-SUFFIX,eefcdn.com,China
 HOST-SUFFIX,eefocus.com,China
 HOST-SUFFIX,eeyy.com,China
+HOST-SUFFIX,effirst.com,China
 HOST-SUFFIX,eflycloud.com,China
 HOST-SUFFIX,egsea.com,China
 HOST-SUFFIX,ehaier.com,China
@@ -4242,6 +4243,7 @@ HOST-SUFFIX,nfoservers.com,China
 HOST-SUFFIX,nfpeople.com,China
 HOST-SUFFIX,ngabbs.com,China
 HOST-SUFFIX,ngacn.cc,China
+HOST-SUFFIX,ngarihealth.com,China
 HOST-SUFFIX,nia-teams.com,China
 HOST-SUFFIX,nic.xin,China
 HOST-SUFFIX,nicaifu.com,China

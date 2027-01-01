@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-31 06:15:49
+# UPDATED: 2027-01-01 06:50:14
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Games/GamesAll.list
 # LICENSE: MIT
 # DOMAIN: 96
-# DOMAIN-SUFFIX: 1120
+# DOMAIN-SUFFIX: 1122
 # DOMAIN-KEYWORD: 1
 
 DOMAIN,a.ppy.sh
@@ -490,6 +490,7 @@ DOMAIN-SUFFIX,humblebundle.com
 DOMAIN-SUFFIX,hutpromos.com
 DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,hypergryph.cn
 DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,hypergryph.com.cn
@@ -593,6 +594,7 @@ DOMAIN-SUFFIX,mail4399.com
 DOMAIN-SUFFIX,maimai.wahlap.com
 DOMAIN-SUFFIX,maindown4399.com
 DOMAIN-SUFFIX,makearmanotwar.com
+DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,marioandluigidreamteam.com
 DOMAIN-SUFFIX,mariobroswii.com
 DOMAIN-SUFFIX,mariokart.cn
